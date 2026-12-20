@@ -20,7 +20,7 @@ public class CombatRestrictionsModule extends Module {
     @Override public String id() { return "combat-restrictions"; }
     @Override public String name() { return "Combat Kısıtları"; }
     @Override public Category category() { return Category.COMBAT; }
-    @Override public Material icon() { return Material.CHAIN; }
+    @Override public Material icon() { return Material.TRIPWIRE_HOOK; }
     @Override public String description() { return "Savaştayken elytra ve pearl/chorus kullanımını engeller (Combat Log gerekir)."; }
     @Override public boolean defaultOn() { return false; }
     @Override public java.util.List<Setting> settings() {
