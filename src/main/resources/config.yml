@@ -1,0 +1,146 @@
+# Modülleri açıp kapatmak için oyunda /omnibase yaz (kontrol paneli).
+# Açık/kapalı durumu modules.yml dosyasında tutulur.
+# Ayarları değiştirince /omnibase reload yaz, sonra ilgili modülü panelden kapatıp aç.
+settings:
+  homes:
+    max: 3
+  teleports:
+    warmup-seconds: 3
+    rtp-radius: 3000
+  death-chest:
+    protect-seconds: 60
+  combat-log:
+    seconds: 15
+    blocked-commands: [home, homes, tpa, spawn, warp, back, rtp]
+  pearl-cooldown:
+    seconds: 10
+  damage-limit:
+    max: 14.0
+  banned-items:
+    list: [ELYTRA, END_CRYSTAL, TNT_MINECART]
+  item-limits:
+    limits:
+      TOTEM_OF_UNDYING: 4
+      ENCHANTED_GOLDEN_APPLE: 8
+      ENDER_PEARL: 16
+  enchant-limits:
+    max-level: 4
+  one-time-crafts:
+    items: [NETHERITE_SWORD, MACE]
+  vein-miner:
+    max-blocks: 32
+  worldedit:
+    max-blocks: 500000
+  announcements:
+    interval-seconds: 300
+    messages:
+      - "Home belirlemek için /sethome, menü için /homes"
+      - "Kit için /kit, kurallar için /kit rules"
+  welcome:
+    message: "&e%player% &7sunucuya katıldı!"
+  tab-list:
+    header: "&b&lOmniBase\n&7TPS: &f%tps% &8| &7Online: &f%online%"
+    footer: "&7Ping: &f%ping%ms"
+  kits:
+    cooldown-seconds: 3600
+    kits:
+      starter: ["STONE_SWORD:1", "STONE_PICKAXE:1", "COOKED_BEEF:16"]
+    rules:
+      - "1) Hile ve x-ray yasak."
+      - "2) Grief yasak."
+      - "3) Birbirinize saygılı olun."
+  lag-monitor:
+    min-tps: 17.0
+    min-simulation-distance: 4
+  item-clear:
+    interval-seconds: 300
+  mob-limiter:
+    per-chunk: 24
+  bots:
+    max-per-command: 100
+  unstable-smp:
+    break-blocks: true
+    orbital-cooldown-seconds: 30
+    orbital-power: 4.0
+    nuke-power: 15.0
+  hopper-limiter:
+    per-chunk: 32
+  redstone-limiter:
+    max-per-second: 1500
+  anticheat-lite:
+    max-reach: 6.0
+    max-cps: 30
+    max-breaks: 14
+    max-speed: 1.0
+  ranks:
+    default: member
+    health-below-name: true
+    chat-separator: " &8» &f"
+    list:
+      member:
+        prefix: "&7"
+        priority: 0
+      vip:
+        prefix: "&a[VIP] &a"
+        priority: 10
+      mod:
+        prefix: "&9[Mod] &9"
+        priority: 50
+      admin:
+        prefix: "&c[Admin] &c"
+        priority: 100
+  rules:
+    lines:
+      - "1) Hile ve x-ray yasak."
+      - "2) Grief yasak."
+      - "3) Birbirinize saygılı olun."
+  lifesteal:
+    start-hearts: 10
+    max-hearts: 20
+    eliminate: true
+  death-ban:
+    minutes: 30
+  border-shrink:
+    interval-minutes: 60
+    shrink-blocks: 50
+    min-size: 200
+  weapon-cooldowns:
+    list:
+      MACE: 8
+  recipe-blocker:
+    list: [TNT]
+  elytra-rules:
+    boost-cooldown-seconds: 5
+  tree-capitator:
+    max-blocks: 64
+    require-sneak: true
+  sleep-vote:
+    percent: 50
+  afk:
+    afk-seconds: 300
+    kick-seconds: 0
+  death-messages:
+    pvp: "&c%victim% &7oyuncusunu &c%killer% &7öldürdü"
+    other: "&c%victim% &7öldü"
+  chat-filter:
+    delay-seconds: 2
+    words: []
+  warns:
+    kick-at: 3
+  entity-cleaner:
+    interval-seconds: 60
+    per-chunk: 40
+  spawn-protection:
+    radius: 16
+  respawn-protection:
+    seconds: 5
+  combat-restrictions:
+    block-elytra: true
+    block-pearl: true
+  weather-control:
+    no-rain: true
+    always-day: false
+  daily-reward:
+    items: ["DIAMOND:1", "COOKED_BEEF:16", "GOLDEN_APPLE:2"]
+  auto-restart:
+    hours: 6

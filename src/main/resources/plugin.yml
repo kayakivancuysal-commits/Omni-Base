@@ -1,0 +1,131 @@
+name: OmniBase
+version: 0.6.0
+main: com.omnibase.OmniBasePlugin
+api-version: '1.21'
+description: All-in-one Paper plugin with an in-game control panel
+commands:
+  omnibase:
+    description: Kontrol panelini açar
+    aliases: [ob]
+  sethome:
+    description: Home belirle
+  home:
+    description: Home'a ışınlan
+  delhome:
+    description: Home sil
+  homes:
+    description: Home menüsünü aç
+  team:
+    description: Takım komutları
+  nick:
+    description: Takma ad belirle
+  vanish:
+    description: Görünmez ol
+  tpa:
+    description: Işınlanma isteği gönder
+  tpaccept:
+    description: Isteği kabul et
+  tpdeny:
+    description: Isteği reddet
+  back:
+    description: Önceki konuma dön
+  spawn:
+    description: Spawn'a git
+  rtp:
+    description: Rastgele ışınlan
+  warp:
+    description: Warp'a git
+  setwarp:
+    description: Warp oluştur
+  delwarp:
+    description: Warp sil
+  kit:
+    description: Kit al / kurallar
+  punish:
+    description: Ceza ver
+  unpunish:
+    description: Cezayı kaldır
+  freeze:
+    description: Oyuncuyu dondur
+  blocklog:
+    description: Blok geçmişi
+  invsee:
+    description: Envanter gör
+  heal:
+    description: Can yenile
+  feed:
+    description: Açlık doldur
+  lag:
+    description: Sunucu durumu
+  bot:
+    description: PvP botları
+  we:
+    description: Dahili World Edit
+  pregen:
+    description: Dünya ön-üretimi
+  unstable:
+    description: Unstable SMP eşyaları
+  rank:
+    description: Rütbe yönetimi
+  rules:
+    description: Kural sayfaları
+  hearts:
+    description: Lifesteal kalp komutları
+  skin:
+    description: Skin değiştir
+  staffmode:
+    description: Yetkili modu
+  warn:
+    description: Oyuncuyu uyar
+  warns:
+    description: Uyarıları gör
+  clearwarns:
+    description: Uyarıları temizle
+  backpack:
+    description: Sırt çantası
+    aliases: [bp]
+  stats:
+    description: İstatistikler
+  near:
+    description: Yakındaki oyuncular
+  msg:
+    description: Özel mesaj
+    aliases: [tell, w]
+  r:
+    description: Özel mesaja cevap
+  ignore:
+    description: Oyuncuyu engelle
+  sc:
+    description: Yetkili sohbeti
+    aliases: [staffchat]
+  broadcast:
+    description: Duyuru yap
+    aliases: [bc]
+  clearchat:
+    description: Sohbeti temizle
+    aliases: [cc]
+  cspy:
+    description: Komut casusu
+  daily:
+    description: Günlük ödül
+  ping:
+    description: Ping göster
+  seen:
+    description: Son görülme
+permissions:
+  omnibase.admin:
+    default: op
+  omnibase.staff:
+    default: op
+  omnibase.homes.unlimited:
+    default: op
+  omnibase.deathchest.bypass:
+    default: op
+  omnibase.nick.color:
+    default: op
+  omnibase.worldedit:
+    default: op
+  omnibase.kit:
+    default: true
+  omnibase.deathban.bypass:
+    default: op
