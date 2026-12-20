@@ -20,7 +20,7 @@ Gereken: JDK 21 ve Maven.
 3. Komut gerekiyorsa `plugin.yml`'e ve `OmniBasePlugin` komut listesine ekle.
 Panelde otomatik görünür.
 
-## Modüller (70)
+## Modüller (76)
 - **Oyuncular:** homes, death-chest, nicknames, teams, welcome, teleports (tpa/back/spawn/rtp/warp), tab-list, ranks (/rank)
 - **Combat:** combat-log, pearl-cooldown, damage-limit, head-drops, bots (/bot spawn ... player = Mannequin botu)
 - **Eşyalar:** banned-items, item-limits, enchant-limits, one-time-crafts
@@ -53,3 +53,11 @@ Kurulum için KURULUM.md dosyasına bak.
 - Yetkili: staff-chat (/sc /broadcast /clearchat), command-spy (/cspy)
 - Kit: daily-reward (/daily)
 - Optimizer: auto-restart
+
+## Yeni (0.7.0) - Bot motoru
+- Ortak BotManager: Mannequin botları yürür, zıplar, vurur, canı düşünce pot içer (iyileşir)
+- war-horn: /warhorn give, sağ tık = yardımcı bot takımı çağırır
+- bot-duel: /duel bot [1-3] 1v1 antrenman
+- bot-waves: /waves start artan dalgalar, ödül
+- bots: /bot spawn player|pro (pot içen botlar)
+- totem-pop, kill-effects, staff-utils (/fly /gmc /gms /gma /gmsp /repair)
